@@ -2,6 +2,9 @@
 Gene level differential expression and pathway enrichment analysis
 # Transcriptomic Re-Analysis of Synaptic Signaling in the Huntington’s Disease Caudate Nucleus (GSE3790)
 
+[![DOI](https://zenodo.org/badge/github/1520579003.svg)](https://doi.org/10.5281/zenodo.25870256)
+
+
 ## Overview
 This repository contains an independent, gene-level differential expression and pathway enrichment re-analysis of post-mortem human caudate nucleus microarray data from [Hodges et al. (2006)](https://oup.com "Hodges et al. 2006 Human Molecular Genetics GSE3790") (NCBI GEO Accession: **GSE3790**).
 
