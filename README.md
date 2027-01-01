@@ -14,6 +14,30 @@ This repository contains an independent, gene-level differential expression and 
   * **722 Upregulated genes** in HD (including *ERBB2IP*, *TCF4*, and *GFAP*).
 * **Pathway Enrichment (KEGG 2026):** Downregulated genes are strongly enriched for **Long-Term Potentiation** (`FDR = 6.62e-09`), **Glutamatergic Synapse** (`FDR = 8.79e-06`), **Dopaminergic Synapse** (`FDR = 1.48e-05`), and **Calcium Signaling** (`FDR = 1.62e-05`). Upregulated genes showed no statistically significant pathway enrichment (`FDR > 0.05`).
 
+## Results & Visualizations
+
+### 1. Global Sample Clustering (PCA)
+Principal Component Analysis across 13,237 unique genes shows clear separation between HD and Control caudate samples along PC1 (15.3% variance).
+
+![PCA of Caudate Nucleus Unique-Gene Expression](1_HD_PCA_Plot.png)
+
+### 2. Differential Gene Expression (Volcano Plot)
+Differential expression testing (`limma`, FDR < 0.05, |log2FC| > 0.5) identified 857 downregulated and 722 upregulated genes in HD caudate tissue.
+
+![Volcano Plot of Caudate Nucleus Dysregulation in HD](2_HD_Volcano_Plot.png)
+
+### 3. Top Altered Transcript (*C20orf27*)
+*C20orf27* was the single most statistically significant altered gene (`log2FC = -1.66`, `FDR = 1.93e-12`).
+
+![Expression of Top Altered Gene C20orf27](3_Top_Gene_Boxplot.png)
+
+### 4. KEGG 2026 Pathway Enrichment
+Over-representation analysis (Enrichr, KEGG 2026) of the top 100 downregulated genes confirmed strong suppression of synaptic plasticity and signaling cascades, whereas the top 100 upregulated genes showed no pathways passing the `FDR < 0.05` threshold.
+
+![Top Enriched KEGG 2026 Pathways Downregulated in HD](4_Enrichr_Downregulated_KEGG_Axes.png)
+
+![Top Enriched KEGG 2026 Pathways Upregulated in HD](4_Enrichr_Upregulated_KEGG_Axes.png)
+
 
 ## Repository Structure
 ```text
